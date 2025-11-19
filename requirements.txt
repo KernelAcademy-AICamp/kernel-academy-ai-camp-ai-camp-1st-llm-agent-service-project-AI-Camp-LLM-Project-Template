@@ -1,0 +1,16 @@
+requests
+bs4
+PyPDF2
+python-dotenv
+datasets
+openai
+anthropic
+parlant
+httpx
+lxml
+moto
+pymongo
+pinecone
+sentence-transformers
+deep-translator
+toon-python
